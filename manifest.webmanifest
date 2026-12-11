@@ -1,0 +1,10 @@
+{
+  "name": "Daymark — Personal Productivity",
+  "short_name": "Daymark",
+  "description": "A calm, local-first space to plan your day and grow across five life zones.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f6f7f2",
+  "theme_color": "#f6f7f2",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}
